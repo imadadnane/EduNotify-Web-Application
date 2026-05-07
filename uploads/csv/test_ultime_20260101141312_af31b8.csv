@@ -1,0 +1,6 @@
+﻿Surname;Given_Name;Section;Day;Parent_Email;Phone;Status;Reason
+"Muller";"Hans";"2AP1";"2025-01-30";"[email protected]";"0611223344";"1";"Maladie"
+ "L'oiseau" ; "Cécile" ; 2AP2 ; 30/01/2025 ; [email protected] ; 0622334455 ; 0 ; Retard
+"GLOBAL_QUOTE;Robot;2AP3;2025-02-01;[email protected];0699999999;1;Test Guillemets"
+Benkirane,Saïd,2AP1,01-02-2025,[email protected],0688776655,1,Réparation Virgule
+"O'Connor";"John";"2AP1";"2025/02/03";"[email protected]";"0600000000";"Yes";"Rdv "Médical""

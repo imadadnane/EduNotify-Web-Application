@@ -1,0 +1,19 @@
+<?php
+// config/notification_config.php
+// ⚠️  DO NOT commit real credentials. Use environment variables in production.
+
+// --- Configuration EMAIL (Gmail) ---
+define('SMTP_HOST', 'smtp.gmail.com');
+define('SMTP_PORT', 587);
+define('SMTP_USERNAME', 'your_email@gmail.com');
+define('SMTP_PASSWORD', 'your_app_password_here');
+define('SMTP_FROM_EMAIL', 'your_email@gmail.com');
+define('SMTP_FROM_NAME', 'EduNotify Admin');
+
+// --- Configuration WHATSAPP (Twilio) ---
+define('TWILIO_ACCOUNT_SID', 'YOUR_TWILIO_ACCOUNT_SID');
+define('TWILIO_AUTH_TOKEN', 'YOUR_TWILIO_AUTH_TOKEN');
+define('TWILIO_WHATSAPP_FROM', 'whatsapp:+14155238886');  // Numéro Sandbox Twilio
+
+define('NOTIFICATION_DEBUG', true);
+?>

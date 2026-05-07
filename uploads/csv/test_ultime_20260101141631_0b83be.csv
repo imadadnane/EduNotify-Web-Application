@@ -1,0 +1,6 @@
+﻿Nom;Prenom;Classe;Date;Heure_Debut;Heure_Fin;Matiere;Motif;Justifie;Email_Parent;Telephone
+"Alami";"Samir";"2AP1";"2025-03-10";"08:00";"10:00";"Mathématiques";"Rendez-vous médical";"1";"[email protected]";"0611223344"
+"Bernard";"Sophie";"2AP1";"2025-03-10";"14:00";"16:00";"Physique";"Maladie";"Oui";"[email protected]";"0622334455"
+"Dubois";"Thomas";"2AP2";"2025-03-11";"10:00";"12:00";"Informatique";"Panne de réveil";"Non";"[email protected]";"0633445566"
+"El Fassi";"Karim";"2AP3";"12/03/2025";"";"";"";"Absence injustifiée";"0";"[email protected]";"0644556677"
+"Martin";"Julie";"2AP1";"2025-03-13";"08:00";"12:00";"Français";"Compétition sportive";"Yes";"[email protected]";"0655667788"
